@@ -69,6 +69,9 @@
     display:block;margin-top:.35rem;color:var(--muted);
     font-family:Verdana,Geneva,sans-serif;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;
   }
+  .games details{margin-top:.8rem}
+  .games summary{cursor:pointer;color:var(--accent);font-family:Verdana,Geneva,sans-serif;font-size:.8rem}
+  .games details p{margin-top:.5rem;color:var(--muted);font-size:.92rem}
   .games .dl{
     display:inline-block;margin-top:.8rem;padding:.45rem 1rem;
     border:1px solid var(--accent);border-radius:999px;
@@ -114,19 +117,19 @@
   <h2>Game yang sudah diterjemahkan</h2>
   <p class="lead">Belasan game sudah diterjemahkan ke Bahasa Indonesia dan terkonfirmasi jalan di game aslinya. Bahasa gaul dan idiom diterjemahkan natural sesuai konteks, bukan harfiah, dan hasilnya dicek ulang sebelum dikirim.</p>
   <ul class="games">
-    <li><span class="title">Game pertama (src.rpa)</span><span class="engine">Ren'Py</span></li>
-    <li><span class="title">Corruption of Belrand</span><span class="engine">RPG Maker</span><a class="dl" href="downloads/belrand-game-messages-indo.csv" download>Download patch Indo</a></li>
-    <li><span class="title">Introvert Communication</span><span class="engine">TyranoScript / Electron</span><a class="dl" href="downloads/introvert-scenario-indo.zip" download>Download patch Indo</a></li>
-    <li><span class="title">CindermoorsBell</span><span class="engine">Electron</span><a class="dl" href="downloads/cindermoors-indo.zip" download>Download patch Indo</a></li>
-    <li><span class="title">Falling Sister</span><span class="engine">Electron</span><a class="dl" href="downloads/falling-sister-indo-patch.zip" download>Download patch Indo</a></li>
-    <li><span class="title">HOLLOWWALD</span><span class="engine">RPG Maker MZ</span><a class="dl" href="downloads/hollowwald-indo-data.zip" download>Download patch Indo</a></li>
-    <li><span class="title">Female Knight Cecily</span><span class="engine">RPG Maker MV</span></li>
-    <li><span class="title">ShowFirst3</span><span class="engine">RPG Maker</span></li>
-    <li><span class="title">Teaching a Frustrated Streetwalking Sugar-Baby Brat Gyaru</span><span class="engine">RPG Maker</span></li>
-    <li><span class="title">Game RPG Maker (17 file data)</span><span class="engine">RPG Maker</span><a class="dl" href="downloads/game8-indo-data.zip" download>Download patch Indo</a></li>
-    <li><span class="title">囚われの姫は産母の塔で眠る</span><span class="engine">RPG Maker · dari Bahasa Jepang</span></li>
-    <li><span class="title">Croix x Scramble</span><span class="engine">RPG Maker · data + gambar peta</span></li>
-    <li><span class="title">Daily Lives of My Countryside</span><span class="engine">RPG Maker</span></li>
+    <li><span class="title">Game pertama (src.rpa)</span><span class="engine">Ren'Py</span><details><summary>How to / Cara pemasangan</summary><p>Backup file src.rpa asli di folder game, lalu ganti dengan src.rpa versi Indo ini. Jalankan game seperti biasa, teksnya langsung Bahasa Indonesia.</p></details></li>
+    <li><span class="title">Corruption of Belrand</span><span class="engine">RPG Maker</span><a class="dl" href="downloads/belrand-game-messages-indo.csv" download>Download patch Indo</a><details><summary>How to / Cara pemasangan</summary><p>Backup game_messages.csv asli, lalu ganti dengan file CSV Indo ini di folder yang sama. Di menu bahasa game, pilih 繁體中文 (Traditional Chinese) untuk menampilkan Bahasa Indonesia. Bahasa Inggris tetap utuh.</p></details></li>
+    <li><span class="title">Introvert Communication</span><span class="engine">TyranoScript / Electron</span><a class="dl" href="downloads/introvert-scenario-indo.zip" download>Download patch Indo</a><details><summary>How to / Cara pemasangan</summary><p>Extract app.asar pakai alat extract ASAR, hasilnya taruh di folder resources/app, lalu timpa folder data/scenario di dalamnya dengan isi ZIP ini. Rename app.asar jadi app.asar.bak, lalu jalankan game.</p></details></li>
+    <li><span class="title">CindermoorsBell</span><span class="engine">Electron</span><a class="dl" href="downloads/cindermoors-indo.zip" download>Download patch Indo</a><details><summary>How to / Cara pemasangan</summary><p>Extract app.asar, hasilnya taruh di folder resources/app, lalu timpa file di dist/assets dengan isi ZIP ini. Rename app.asar jadi app.asar.bak, jalankan game, lalu pilih bahasa Português (PT) untuk Bahasa Indonesia.</p></details></li>
+    <li><span class="title">Falling Sister</span><span class="engine">Electron</span><a class="dl" href="downloads/falling-sister-indo-patch.zip" download>Download patch Indo</a><details><summary>How to / Cara pemasangan</summary><p>Rename folder resources/patch lama jadi patch.bak, lalu extract ZIP ini ke folder resources sehingga muncul folder patch baru. Jalankan game dan pilih bahasa Jepang (日本語) untuk Bahasa Indonesia. Bahasa Inggris tetap utuh.</p></details></li>
+    <li><span class="title">HOLLOWWALD</span><span class="engine">RPG Maker MZ</span><a class="dl" href="downloads/hollowwald-indo-data.zip" download>Download patch Indo</a><details><summary>How to / Cara pemasangan</summary><p>Backup folder save dulu. Extract ZIP, lalu copy folder data ke folder game dan timpa data lama. Jalankan game, teksnya langsung Bahasa Indonesia.</p></details></li>
+    <li><span class="title">Female Knight Cecily</span><span class="engine">RPG Maker MV</span><details><summary>How to / Cara pemasangan</summary><p>Backup folder save dulu. Extract ZIP, lalu copy folder data ke folder www game dan timpa data lama. Jalankan game.</p></details></li>
+    <li><span class="title">ShowFirst3</span><span class="engine">RPG Maker</span><details><summary>How to / Cara pemasangan</summary><p>Backup folder save dulu. Extract ZIP, lalu copy folder data ke folder game dan timpa data lama. Jalankan game.</p></details></li>
+    <li><span class="title">Teaching a Frustrated Streetwalking Sugar-Baby Brat Gyaru</span><span class="engine">RPG Maker</span><details><summary>How to / Cara pemasangan</summary><p>Backup folder save dulu. Extract ZIP, lalu copy folder data ke folder game dan timpa data lama. Jalankan game.</p></details></li>
+    <li><span class="title">Game RPG Maker (17 file data)</span><span class="engine">RPG Maker</span><a class="dl" href="downloads/game8-indo-data.zip" download>Download patch Indo</a><details><summary>How to / Cara pemasangan</summary><p>Backup folder save dulu. Extract ZIP, lalu copy folder data ke folder game dan timpa data lama. Jalankan game.</p></details></li>
+    <li><span class="title">囚われの姫は産母の塔で眠る</span><span class="engine">RPG Maker · dari Bahasa Jepang</span><details><summary>How to / Cara pemasangan</summary><p>Backup folder save dulu. Extract ZIP, lalu copy folder data ke folder game dan timpa data lama. Jalankan game, judul dan teksnya Bahasa Indonesia.</p></details></li>
+    <li><span class="title">Croix x Scramble</span><span class="engine">RPG Maker · data + gambar peta</span><details><summary>How to / Cara pemasangan</summary><p>Backup folder save jadi save.bak dulu, ini penting biar progres tidak hilang. Extract ZIP data v6, copy folder data ke folder game dan timpa data lama. Untuk gambar peta Indo, extract ZIP pictures ke folder img lalu gabung/timpa folder pictures, jangan hapus folder pictures lama. Menu plugin tetap Bahasa Inggris.</p></details></li>
+    <li><span class="title">Daily Lives of My Countryside</span><span class="engine">RPG Maker</span><details><summary>How to / Cara pemasangan</summary><p>Backup folder save dulu. Extract ZIP, lalu copy folder data ke folder game dan timpa data lama. Jalankan game.</p></details></li>
   </ul>
 </section>
 
