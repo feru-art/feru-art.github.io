@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feru — Portofolio</title>
+<meta name="description" content="Portofolio Feru: translate game ke Bahasa Indonesia, patch siap pasang untuk Ren'Py, RPG Maker, TyranoScript, dan Electron.">
+<style>
+  :root{
+    --bg:#1a1d23;
+    --bg-soft:#22262f;
+    --card:#262b35;
+    --text:#ece9e2;
+    --muted:#b8b4aa;
+    --accent:#d8c9a3;
+    --line:#3a404c;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:Georgia,'Times New Roman',serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.7;
+  }
+  header{
+    min-height:92vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:4rem 8vw;
+    background:
+      linear-gradient(90deg, rgba(26,29,35,.94) 0%, rgba(26,29,35,.82) 45%, rgba(26,29,35,.35) 100%),
+      url('assets/background.webp') center/cover no-repeat;
+  }
+  nav{
+    position:absolute;top:0;left:0;right:0;
+    display:flex;justify-content:space-between;align-items:center;
+    padding:1.2rem 8vw;
+    font-family:Verdana,Geneva,sans-serif;
+    font-size:.9rem;letter-spacing:.08em;
+  }
+  nav .brand{font-weight:bold;color:var(--accent)}
+  nav a{color:var(--text);text-decoration:none;margin-left:1.6rem}
+  nav a:hover{color:var(--accent)}
+  h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:normal;line-height:1.15;max-width:12ch}
+  h1 em{color:var(--accent);font-style:italic}
+  .tagline{margin-top:1.4rem;max-width:34rem;color:var(--muted);font-size:1.1rem}
+  .cta{
+    margin-top:2.2rem;display:inline-block;width:fit-content;
+    padding:.8rem 1.8rem;border:1px solid var(--accent);border-radius:999px;
+    color:var(--accent);text-decoration:none;
+    font-family:Verdana,Geneva,sans-serif;font-size:.9rem;letter-spacing:.05em;
+  }
+  .cta:hover{background:var(--accent);color:#1a1d23}
+  section{padding:4.5rem 8vw;max-width:72rem;margin:0 auto}
+  h2{font-size:1.9rem;font-weight:normal;margin-bottom:.6rem}
+  h2::after{content:"";display:block;width:3.5rem;height:2px;background:var(--accent);margin-top:.7rem}
+  .lead{color:var(--muted);max-width:42rem;margin-bottom:2rem}
+  .games{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));
+    gap:1rem;list-style:none;
+  }
+  .games li{
+    background:var(--card);border:1px solid var(--line);border-radius:.8rem;
+    padding:1.1rem 1.2rem;
+  }
+  .games .title{font-size:1.05rem}
+  .games .engine{
+    display:block;margin-top:.35rem;color:var(--muted);
+    font-family:Verdana,Geneva,sans-serif;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;
+  }
+  .contact-list{list-style:none;display:grid;gap:1rem;max-width:34rem}
+  .contact-list a{
+    display:flex;justify-content:space-between;gap:1rem;
+    background:var(--bg-soft);border:1px solid var(--line);border-radius:.8rem;
+    padding:1rem 1.2rem;color:var(--text);text-decoration:none;
+  }
+  .contact-list a:hover{border-color:var(--accent)}
+  .contact-list .where{color:var(--muted);font-family:Verdana,Geneva,sans-serif;font-size:.85rem}
+  footer{
+    padding:2rem 8vw;border-top:1px solid var(--line);
+    color:var(--muted);font-size:.9rem;text-align:center;
+  }
+  @media (max-width:640px){
+    header{padding:5rem 6vw 3rem}
+    nav{padding:1rem 6vw}
+    section{padding:3rem 6vw}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <span class="brand">FERU</span>
+    <span>
+      <a href="#game">Game</a>
+      <a href="#kontak">Kontak</a>
+    </span>
+  </nav>
+  <h1>Halo, saya <em>Feru</em>.</h1>
+  <p class="tagline">Saya menerjemahkan game ke Bahasa Indonesia dan mengemasnya jadi patch siap pasang, tanpa mengubah struktur game-nya. Ren'Py, RPG Maker, TyranoScript, sampai Electron.</p>
+  <a class="cta" href="#game">Lihat hasil translate</a>
+</header>
+
+<section id="game">
+  <h2>Game yang sudah diterjemahkan</h2>
+  <p class="lead">Belasan game sudah diterjemahkan ke Bahasa Indonesia dan terkonfirmasi jalan di game aslinya. Bahasa gaul dan idiom diterjemahkan natural sesuai konteks, bukan harfiah, dan hasilnya dicek ulang sebelum dikirim.</p>
+  <ul class="games">
+    <li><span class="title">Game pertama (src.rpa)</span><span class="engine">Ren'Py</span></li>
+    <li><span class="title">Amity Park</span><span class="engine">Ren'Py</span></li>
+    <li><span class="title">Corruption of Belrand</span><span class="engine">RPG Maker</span></li>
+    <li><span class="title">Introvert Communication</span><span class="engine">TyranoScript / Electron</span></li>
+    <li><span class="title">CindermoorsBell</span><span class="engine">Electron</span></li>
+    <li><span class="title">Falling Sister</span><span class="engine">Electron</span></li>
+    <li><span class="title">HOLLOWWALD</span><span class="engine">RPG Maker MZ</span></li>
+    <li><span class="title">Female Knight Cecily</span><span class="engine">RPG Maker MV</span></li>
+    <li><span class="title">ShowFirst3</span><span class="engine">RPG Maker</span></li>
+    <li><span class="title">Teaching a Frustrated Streetwalking Sugar-Baby Brat Gyaru</span><span class="engine">RPG Maker</span></li>
+    <li><span class="title">Game RPG Maker (17 file data)</span><span class="engine">RPG Maker</span></li>
+    <li><span class="title">Putri Tawanan Tertidur di Menara Sang Ibu</span><span class="engine">RPG Maker · dari Bahasa Jepang</span></li>
+    <li><span class="title">Croix x Scramble</span><span class="engine">RPG Maker · data + gambar peta</span></li>
+    <li><span class="title">Daily Lives of My Countryside</span><span class="engine">RPG Maker</span></li>
+  </ul>
+</section>
+
+<section id="kontak">
+  <h2>Kontak</h2>
+  <p class="lead">Mau game favoritmu diterjemahkan ke Bahasa Indonesia? Hubungi saya lewat salah satu di bawah ini.</p>
+  <ul class="contact-list">
+    <li><a href="https://github.com/feru-art"><span>GitHub</span><span class="where">feru-art</span></a></li>
+    <li><a href="https://x.com/felstheamung"><span>X</span><span class="where">@felstheamung</span></a></li>
+    <li><a href="https://www.youtube.com/@Redarthur-yo1dp"><span>YouTube</span><span class="where">Red.arthur</span></a></li>
+  </ul>
+</section>
+
+<footer>
+  <p>© 2026 Feru. Dibuat dengan vibe coding, dipublikasikan gratis lewat GitHub Pages.</p>
+</footer>
+
+</body>
+</html>
